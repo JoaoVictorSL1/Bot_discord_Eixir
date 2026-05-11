@@ -2,7 +2,7 @@
 
 Um bot robusto para Discord desenvolvido em Elixir, focado em consumo de APIs REST e persistência de dados.
 
-## 🚀 Funcionalidades Principais
+##  Funcionalidades Principais
 
 Este projeto implementa mais de 7 comandos funcionais integrados a diferentes APIs REST:
 
@@ -15,7 +15,7 @@ Este projeto implementa mais de 7 comandos funcionais integrados a diferentes AP
 7.  **Persistência JSON**: `!lembrar` e `!lembretes` para gestão de notas pessoais.
 8.  **Utilitários**: `!calc` (Calculadora de expressões) e `!sorteio`.
 
-## 🛠️ Requisitos Técnicos Atendidos
+##  Requisitos Técnicos Atendidos
 
 - **Framework**: Elixir com Supervisor Tree (`--sup`).
 - **Comunicação HTTP**: Utilização da biblioteca **Tesla**.
@@ -23,7 +23,7 @@ Este projeto implementa mais de 7 comandos funcionais integrados a diferentes AP
 - **Arquitetura**: Organização em 4 módulos principais: `BotJVS`, `BotJVS.Consumer`, `BotJVS.Commands` e `BotJVS.Store`.
 - **Segurança**: Credenciais via arquivo `.env`.
 
-## ⚙️ Configuração e Execução
+##  Configuração e Execução
 
 1.  **Dependências**: `mix deps.get`
 2.  **Token**: No arquivo `.env`, preencha `BOT_TOKEN=seu_token`
